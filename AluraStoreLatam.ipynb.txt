@@ -1,0 +1,60 @@
+# ================================
+# Análisis de Ventas - Alura Store
+# ================================
+
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+# --- Cargar los datos ---
+store1 = pd.read_csv("../data/tienda_1.csv")
+store2 = pd.read_csv("../data/tienda_2.csv")
+store3 = pd.read_csv("../data/tienda_3.csv")
+store4 = pd.read_csv("../data/tienda_4.csv")
+
+stores = {
+    "Tienda 1": store1,
+    "Tienda 2": store2,
+    "Tienda 3": store3,
+    "Tienda 4": store4,
+}
+
+# --- Funciones de análisis ---
+def facturacion_total(df):
+    return df["precio"].sum()
+
+def categorias_populares(df):
+    return df["categoria"].value_counts().head(5)
+
+def promedio_evaluacion(df):
+    return df["evaluacion"].mean()
+
+def productos_mas_menos_vendidos(df):
+    ventas = df["producto"].value_counts()
+    return ventas.idxmax(), ventas.idxmin()
+
+def costo_promedio_envio(df):
+    return df["costo_envio"].mean()
+
+# --- Análisis global ---
+resultados = []
+
+for nombre, df in stores.items():
+    facturacion = facturacion_total(df)
+    categoria_top = categorias_populares(df).index[0]
+    eval_prom = promedio_evaluacion(df)
+    prod_mas, prod_menos = productos_mas_menos_vendidos(df)
+    costo_envio = costo_promedio_envio(df)
+    
+    resultados.append({
+        "Tienda": nombre,
+        "Facturación Total": facturacion,
+        "Categoría más popular": categoria_top,
+        "Promedio Evaluación": round(eval_prom,2),
+        "Producto más vendido": prod_mas,
+        "Producto menos vendido": prod_menos,
+        "Costo Promedio Envío": round(costo_envio,2)
+    })
+
+df_resultados = pd.DataFrame(resultados)
+df_resultados

@@ -1,0 +1,27 @@
+
+---
+
+## 📄 **src/analisis.py**
+```python
+import pandas as pd
+
+def facturacion_total(df):
+    """Calcula la facturación total de la tienda."""
+    return df["precio"].sum()
+
+def categorias_populares(df):
+    """Retorna las categorías más vendidas."""
+    return df["categoria"].value_counts()
+
+def promedio_evaluacion(df):
+    """Calcula el promedio de evaluación de clientes."""
+    return df["evaluacion"].mean()
+
+def productos_mas_menos_vendidos(df):
+    """Retorna el producto más y menos vendido."""
+    ventas = df["producto"].value_counts()
+    return ventas.idxmax(), ventas.idxmin()
+
+def costo_promedio_envio(df):
+    """Calcula el costo promedio de envío."""
+    return df["costo_envio"].mean()

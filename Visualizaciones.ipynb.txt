@@ -1,0 +1,17 @@
+# Facturación comparativa
+plt.figure(figsize=(8,5))
+sns.barplot(x="Tienda", y="Facturación Total", data=df_resultados)
+plt.title("Facturación Total por Tienda")
+plt.show()
+
+# Evaluaciones comparativas
+plt.figure(figsize=(8,5))
+sns.barplot(x="Tienda", y="Promedio Evaluación", data=df_resultados)
+plt.title("Promedio de Evaluación de Clientes por Tienda")
+plt.show()
+
+# Costos de envío comparativos
+plt.figure(figsize=(8,5))
+sns.barplot(x="Tienda", y="Costo Promedio Envío", data=df_resultados)
+plt.title("Costo Promedio de Envío por Tienda")
+plt.show()

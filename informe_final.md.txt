@@ -1,0 +1,44 @@
+# Informe Final - Análisis de Tiendas Alura Store
+
+El análisis comparativo de las cuatro tiendas de Alura Store se realizó bajo los cinco criterios solicitados:
+
+1. **Facturación total**
+   - La tienda con mayor facturación fue **Tienda 1** (≈ 1.15 mil millones).
+   - La tienda con menor facturación fue **Tienda 4** (≈ 1.04 mil millones).
+
+2. **Categorías más populares**
+   - En las cuatro tiendas, la categoría más vendida fueron **Muebles**, lo que indica una fuerte demanda en este segmento.
+
+3. **Promedio de evaluación de clientes**
+   - Los clientes otorgaron en promedio:
+     - Tienda 1 → 3.98
+     - Tienda 2 → 4.04
+     - Tienda 3 → 4.05
+     - Tienda 4 → 4.00  
+   - La mejor evaluación la obtuvo **Tienda 3**, y la más baja fue **Tienda 1**.
+
+4. **Productos más y menos vendidos**
+   - Tienda 1: más vendido → *TV LED UHD 4K* / menos vendido → *Auriculares con micrófono*
+   - Tienda 2: más vendido → *Iniciando en programación* / menos vendido → *Juego de mesa*
+   - Tienda 3: más vendido → *Kit de bancas* / menos vendido → *Bloques de construcción*
+   - Tienda 4: más vendido → *Cama box* / menos vendido → *Guitarra eléctrica*
+
+5. **Costo promedio de envío**
+   - Tienda 1 → 26,018.61
+   - Tienda 2 → 25,216.24
+   - Tienda 3 → 24,805.68
+   - Tienda 4 → 23,459.46  
+   - El costo más bajo lo tiene **Tienda 4**, lo que podría indicar una ventaja logística.
+
+---
+
+## Conclusiones
+
+- **Facturación:** La Tienda 4 vende menos que las demás.  
+- **Evaluación de clientes:** La Tienda 3 tiene el mejor puntaje; Tienda 1, el más bajo.  
+- **Costos de envío:** La Tienda 4 tiene la logística más económica.  
+
+## Recomendación
+
+Dado que el objetivo es **identificar la tienda con menor desempeño para venderla**, la **Tienda 4** presenta la **facturación más baja** y no destaca en evaluaciones ni productos vendidos.  
+Por lo tanto, se recomienda **vender la Tienda 4** y reinvertir en un nuevo negocio.
